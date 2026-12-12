@@ -3,5 +3,4 @@ dist/
 .env
 .env.*
 !.env.example
-/pixi.mjs
-/pixi.min.js
+/archive/

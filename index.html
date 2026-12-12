@@ -3,12 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="style.css">
-
-    <title>Document</title>
+    <meta name="description" content="Neon Tic-Tac-Toe — a local two-player HTML5 game built with PixiJS, GSAP, and Web Audio.">
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg">
+    <link rel="stylesheet" href="./src/styles/style.css">
+    <title>Tic-Tac-Toe — Neon HTML5 Game</title>
 </head>
 <body>
-    
-    <script type="module" src = "./main.js"></script>
+    <div id="loader" class="loader" role="status" aria-live="polite">
+        <div class="loader__card">
+            <div class="loader__title">TIC-TAC-TOE</div>
+            <div class="loader__bar">
+                <div id="loader-fill" class="loader__fill"></div>
+            </div>
+            <div id="loader-text" class="loader__text">Loading 0%</div>
+        </div>
+    </div>
+    <script type="module" src="./src/main.js"></script>
 </body>
 </html>
