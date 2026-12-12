@@ -22,7 +22,7 @@ A responsive local two-player Tic-Tac-Toe game built for the browser. This proje
 
 ## Live Demo
 
-Coming after publication.
+[Play the game](https://ahmaddinkaa.github.io/pixijs-tic-tac-toe/)
 
 ## Gameplay Preview
 
